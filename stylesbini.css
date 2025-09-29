@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #E3F2FD;
+}
+
+.wrapper {
+    width: 65vmin;
+    height: 70vmin;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column;
+    background: gray;
+}
+
+.game-details {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 20px 27px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.play-board {
+    width: 100%;
+    height: 87%;
+    display: grid;
+    grid-template: repeat(36, 1fr) / repeat(36, 1fr);
+    background: goldenrod;
+}
+
+.play-board .food {
+    background-color: aqua;
+}
+
+.play-board .head {
+    background: #E3F2FD;
+}
+
+a {
+    color: black;
+    background-color: greenyellow;
+    padding: 5px;
+}
+
+a:hover {
+    border-radius: 5px;
+    border-bottom: 1px solid;
+}
+
+.navbar a:hover {
+    border-radius: 20px;
+    border-bottom: 1px solid greenyellow;
+    background-color: rgba(0, 0, 0, 0.418);
+    float: left;
+    color: blueviolet;
+    text-align: center;
+    padding: 10px 13px;
+    text-decoration: none;
+    font-size: 17px;
+    font-family: arial;
+    font-weight: bold;
+    transition: 0, 4s ease-in-out;
+
+}
+
+@media screen and (max-width:750px) {
+    .navbar .responsive {
+        position: relative;
+    }
+}
+
+p {
+    text-align: center;
+}
